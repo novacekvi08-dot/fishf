@@ -1,0 +1,26 @@
+[gd_scene format=3 uid="uid://cqn4o2ydgqdxn"]
+
+[ext_resource type="Script" uid="uid://cihrcgwhmni0v" path="res://scripts/item/collection.gd" id="1_r6dl0"]
+[ext_resource type="Texture2D" uid="uid://co6wta5vyjm1t" path="res://assets/SpritesPNG/aquarko.png" id="2_crfkj"]
+[ext_resource type="PackedScene" uid="uid://h0ttyuek2or6" path="res://scenes/item/intereact.tscn" id="3_gy18x"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_bncpy"]
+
+[node name="Collection" type="Node2D" unique_id=15527640]
+script = ExtResource("1_r6dl0")
+
+[node name="Sprite2D" type="Sprite2D" parent="." unique_id=1174451232]
+position = Vector2(0, -2)
+scale = Vector2(4.65, 4.65)
+texture = ExtResource("2_crfkj")
+
+[node name="Intereact" parent="." unique_id=365983137 instance=ExtResource("3_gy18x")]
+position = Vector2(-6.0000005, 1.0000002)
+scale = Vector2(1.5, 1.25)
+
+[node name="StaticBody2D" type="StaticBody2D" parent="." unique_id=1082136129]
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="StaticBody2D" unique_id=1993105143]
+position = Vector2(0, 39)
+scale = Vector2(14, 5)
+shape = SubResource("RectangleShape2D_bncpy")

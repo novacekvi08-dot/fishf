@@ -1,0 +1,88 @@
+[gd_scene format=3 uid="uid://hv6qn4ii280o"]
+
+[ext_resource type="Texture2D" uid="uid://bfilptb4q0drs" path="res://assets/inventory/PlaceholderInventory.png" id="1_h0fhq"]
+[ext_resource type="Texture2D" uid="uid://c3brk6llibd72" path="res://assets/inventory/PlaceholderButton.png" id="2_ww2xg"]
+
+[sub_resource type="LabelSettings" id="LabelSettings_e586m"]
+font_size = 30
+
+[node name="ShopChoice" type="Control" unique_id=1862555048]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+
+[node name="TextureRect" type="TextureRect" parent="." unique_id=99472567]
+layout_mode = 1
+anchors_preset = -1
+anchor_top = 0.66300005
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_top = -20.624023
+offset_right = 1.0
+grow_horizontal = 2
+grow_vertical = 0
+texture = ExtResource("1_h0fhq")
+
+[node name="GridContainer" type="GridContainer" parent="." unique_id=412630253]
+layout_mode = 1
+anchors_preset = -1
+anchor_left = 0.126
+anchor_top = 0.201
+anchor_right = 0.859
+anchor_bottom = 0.82800007
+offset_left = -117.65201
+offset_top = 278.752
+offset_right = 117.931946
+offset_bottom = 110.45593
+grow_horizontal = 2
+grow_vertical = 2
+columns = 2
+
+[node name="Buy" type="Button" parent="GridContainer" unique_id=1080776907]
+layout_mode = 2
+icon = ExtResource("2_ww2xg")
+flat = true
+icon_alignment = 1
+
+[node name="Label" type="Label" parent="GridContainer/Buy" unique_id=1648216117]
+layout_mode = 1
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -20.0
+offset_top = -11.5
+offset_right = 20.0
+offset_bottom = 11.5
+grow_horizontal = 2
+grow_vertical = 2
+text = "BUY"
+label_settings = SubResource("LabelSettings_e586m")
+horizontal_alignment = 1
+
+[node name="Sell" type="Button" parent="GridContainer" unique_id=1817219641]
+layout_mode = 2
+icon = ExtResource("2_ww2xg")
+flat = true
+icon_alignment = 1
+
+[node name="Label" type="Label" parent="GridContainer/Sell" unique_id=1972460980]
+layout_mode = 1
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -20.0
+offset_top = -11.5
+offset_right = 20.0
+offset_bottom = 11.5
+grow_horizontal = 2
+grow_vertical = 2
+text = "SELL"
+label_settings = SubResource("LabelSettings_e586m")
+horizontal_alignment = 1

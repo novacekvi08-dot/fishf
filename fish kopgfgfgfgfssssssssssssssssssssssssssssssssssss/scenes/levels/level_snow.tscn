@@ -1,0 +1,77 @@
+[gd_scene format=3 uid="uid://g6ite4tfcgmq"]
+
+[ext_resource type="Texture2D" uid="uid://byhuxmakwmku2" path="res://assets/bg/PlaceholderWater.png" id="1_wicv1"]
+[ext_resource type="PackedScene" uid="uid://bg48bnghfweho" path="res://scenes/item/trans.tscn" id="2_0tdg6"]
+[ext_resource type="Texture2D" uid="uid://dw7a5px3ym25i" path="res://assets/items/PlaceholderDock.png" id="3_wkptj"]
+[ext_resource type="PackedScene" uid="uid://s1xc24nt4jj2" path="res://scenes/npcs/quest_npc.tscn" id="6_74sld"]
+[ext_resource type="PackedScene" uid="uid://cqn4o2ydgqdxn" path="res://scenes/item/collection.tscn" id="7_mqehf"]
+[ext_resource type="PackedScene" uid="uid://d3fdb2i1pnq16" path="res://scenes/item/transTouch.tscn" id="7_ugsq5"]
+[ext_resource type="PackedScene" uid="uid://x7ixskn1mbjl" path="res://scenes/player/player.tscn" id="8_bklgs"]
+
+[node name="LevelBeach" type="Node2D" unique_id=976368561]
+
+[node name="Background" type="Sprite2D" parent="." unique_id=758812146]
+position = Vector2(577.5, 329)
+scale = Vector2(0.5973958, 0.59629625)
+texture = ExtResource("1_wicv1")
+
+[node name="Bordel" type="Node2D" parent="." unique_id=1031207377]
+y_sort_enabled = true
+
+[node name="Trans" parent="Bordel" unique_id=764515447 instance=ExtResource("2_0tdg6")]
+position = Vector2(992, 335)
+end = "res://scenes/levels/shop.tscn"
+
+[node name="Sprite2D" type="Sprite2D" parent="Bordel/Trans" unique_id=1804933630]
+texture = ExtResource("3_wkptj")
+
+[node name="Trans2" parent="Bordel" unique_id=1089594499 instance=ExtResource("7_ugsq5")]
+position = Vector2(1059, 97)
+end = "res://scenes/levels/level_beach.tscn"
+pos = Vector2(500, 200)
+
+[node name="Npc" parent="Bordel" unique_id=1928082226 instance=ExtResource("6_74sld")]
+position = Vector2(937, 657)
+questNums = Array[int]([0, 1])
+items = Array[Dictionary]([{
+&"amount": 1,
+&"name": "Deal"
+}, {
+&"amount": 1,
+&"name": "Cool Deal"
+}])
+completeQuest = 2
+dialogue = Array[String](["Hello! How are you kind sir?", "I am doing alright...", "Have you seen my deal, though?", "Your deal?", "Yes, I need to find it!", "I can help!", "Can you find the cooler deal too?", "Sure."])
+faces = Array[String](["res://assets/text/PlaceholderPlayerHeadHappier.png", "res://assets/text/PlaceholderNpcHeadSad.png", "res://assets/text/PlaceholderNpcHeadSad.png", "res://assets/text/PlaceholderPlayerHeadSad.png", "res://assets/text/PlaceholderNpcHeadSad.png", "res://assets/text/PlaceholderPlayerHeadHappier.png", "res://assets/text/PlaceholderNpcHeadSad.png", "res://assets/text/PlaceholderPlayerHeadHappy.png"])
+afterDialogue = Array[String](["Hello! I fish here by the way!", "Yeah!"])
+afterFaces = Array[String](["res://assets/text/PlaceholderPlayerHeadHappy.png", "res://assets/text/PlaceholderPlayerHeadHappier.png"])
+questDialogue = Array[Array]([["Oh! You found my deal!", "Yup! Here you go!", "Thank you!"], ["You found the cool deal?", "I did!", "Wow! You are a hero!"]])
+questFaces = Array[Array]([["res://assets/text/PlaceholderNpcHeadHappier.png", "res://assets/text/PlaceholderPlayerHeadHappy.png", "res://assets/text/PlaceholderNpcHeadHappier.png"], ["res://assets/text/PlaceholderNpcHeadAngry.png", "res://assets/text/PlaceholderPlayerHeadHappier.png", "res://assets/text/PlaceholderNpcHeadHappier.png"]])
+completeDialogue = Array[String](["You found both my deals!", "As a reward I will give you this scarf!"])
+completeFaces = Array[String](["res://assets/text/PlaceholderNpcHeadHappier.png", "res://assets/text/PlaceholderNpcHeadHappier.png"])
+afterCompleteDialogue = Array[String](["Thank you so much!", "No problem."])
+afterCompleteFaces = Array[String](["res://assets/text/PlaceholderNpcHeadAngry.png", "res://assets/text/PlaceholderPlayerHeadHappy.png"])
+talkedQuest = 3
+sprites = Array[String](["res://assets/characters/PlaceholderNPC2.png", "res://assets/characters/PlaceholderNPC2Hat.png"])
+defaultSprite = "res://assets/characters/PlaceholderNPC3.png"
+completeSprite = "res://assets/characters/PlaceholderNPC2Drip.png"
+reward = {
+&"amount": 1,
+&"name": "Scarf",
+&"price": 0,
+&"rarity": 6,
+&"ref": "res://assets/items/PlaceholderScarf.png",
+&"type": 5
+}
+
+[node name="Trans3" parent="Bordel" unique_id=1353145965 instance=ExtResource("7_ugsq5")]
+position = Vector2(643, 861)
+scale = Vector2(1, 1)
+end = "res://scenes/levels/sleep.tscn"
+
+[node name="Collection" parent="Bordel" unique_id=15527640 instance=ExtResource("7_mqehf")]
+scale = Vector2(0.5, 0.5)
+
+[node name="Player" parent="Bordel" unique_id=1984202951 instance=ExtResource("8_bklgs")]
+position = Vector2(1413, 676)
+speed = 20000

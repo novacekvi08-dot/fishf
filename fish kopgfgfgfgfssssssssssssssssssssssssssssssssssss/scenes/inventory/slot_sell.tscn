@@ -1,0 +1,114 @@
+[gd_scene format=3 uid="uid://d0ghvdgjmam6e"]
+
+[ext_resource type="Texture2D" uid="uid://cis7xfkinukui" path="res://assets/inventory/PlaceholderSlot.png" id="1_pybir"]
+[ext_resource type="Script" uid="uid://bgw8pbrdrr2yw" path="res://scripts/inventory/slot_sell.gd" id="2_pybir"]
+[ext_resource type="Texture2D" uid="uid://cy2super2uprt" path="res://assets/items/PlaceholderFish.png" id="3_cfnya"]
+[ext_resource type="Texture2D" uid="uid://gafxfboe2yyo" path="res://assets/inventory/PlaceholderInfo.png" id="4_v6hee"]
+[ext_resource type="AudioStream" uid="uid://dpv5fvhthuawy" path="res://assets/sounds/ni.mp3" id="5_cfnya"]
+
+[sub_resource type="ImageTexture" id="ImageTexture_32r0j"]
+
+[sub_resource type="LabelSettings" id="LabelSettings_v6hee"]
+line_spacing = -4.0
+font_size = 15
+
+[sub_resource type="LabelSettings" id="LabelSettings_cfnya"]
+font_size = 11
+
+[node name="Slot" type="TextureRect" unique_id=649160834]
+offset_right = 102.0
+offset_bottom = 99.0
+texture = ExtResource("1_pybir")
+script = ExtResource("2_pybir")
+
+[node name="ItemVis" type="TextureRect" parent="." unique_id=515926947]
+visible = false
+layout_mode = 0
+offset_right = 102.0
+offset_bottom = 99.0
+texture = ExtResource("3_cfnya")
+expand_mode = 1
+
+[node name="Amount" type="Label" parent="." unique_id=1379720229]
+layout_mode = 1
+anchors_preset = 3
+anchor_left = 1.0
+anchor_top = 1.0
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_left = -23.0
+offset_top = -23.0
+grow_horizontal = 0
+grow_vertical = 0
+text = "100"
+horizontal_alignment = 2
+
+[node name="Price" type="Label" parent="." unique_id=2041970314]
+layout_mode = 1
+offset_right = 28.0
+offset_bottom = 23.0
+text = "100$$$$$"
+
+[node name="Button" type="Button" parent="." unique_id=816700875]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+icon = SubResource("ImageTexture_32r0j")
+flat = true
+
+[node name="Info" type="TextureRect" parent="." unique_id=1548640011]
+visible = false
+layout_mode = 1
+anchors_preset = -1
+anchor_left = -0.054
+anchor_top = -1.0610001
+anchor_right = 1.0150001
+offset_left = 0.008000374
+offset_top = 0.039009094
+offset_right = -0.030014038
+offset_bottom = 4.0
+grow_horizontal = 2
+texture = ExtResource("4_v6hee")
+expand_mode = 2
+
+[node name="Label" type="Label" parent="Info" unique_id=1121254508]
+layout_mode = 1
+anchors_preset = -1
+anchor_top = 0.007
+anchor_right = 1.0
+anchor_bottom = 0.319
+offset_left = 2.5
+offset_top = 1.2369986
+offset_right = 1.5
+offset_bottom = 1.2549973
+grow_horizontal = 2
+text = "XXXXXXXXXXXXXXXXXXXXXX"
+label_settings = SubResource("LabelSettings_v6hee")
+autowrap_mode = 3
+
+[node name="Label2" type="Label" parent="Info" unique_id=106854352]
+layout_mode = 1
+anchors_preset = -1
+anchor_top = 0.29500002
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_left = 2.5
+offset_top = 10.844997
+offset_right = 3.5
+offset_bottom = 9.839996
+grow_horizontal = 2
+text = "Type: XXXXXXXX
+Rarity: XXXXXXXX
+Level: X"
+label_settings = SubResource("LabelSettings_cfnya")
+autowrap_mode = 3
+
+[node name="AudioStreamPlayer2D" type="AudioStreamPlayer2D" parent="." unique_id=354534422]
+stream = ExtResource("5_cfnya")
+
+[connection signal="mouse_entered" from="Button" to="." method="_on_button_mouse_entered"]
+[connection signal="mouse_exited" from="Button" to="." method="_on_button_mouse_exited"]
+[connection signal="pressed" from="Button" to="." method="_on_button_pressed"]

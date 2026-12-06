@@ -1,0 +1,50 @@
+[gd_scene format=3 uid="uid://cwjeire4841cn"]
+
+[ext_resource type="Texture2D" uid="uid://gafxfboe2yyo" path="res://assets/inventory/PlaceholderInfo.png" id="1_ge3ap"]
+
+[sub_resource type="LabelSettings" id="LabelSettings_x8lmm"]
+font_size = 15
+
+[sub_resource type="LabelSettings" id="LabelSettings_ck1dj"]
+font_size = 12
+
+[node name="Info" type="TextureRect" unique_id=1538854898]
+visible = false
+anchors_preset = -1
+anchor_top = -0.768
+anchor_right = 1.0
+offset_top = 0.03199768
+offset_bottom = 4.0
+grow_horizontal = 2
+texture = ExtResource("1_ge3ap")
+expand_mode = 2
+
+[node name="Label" type="Label" parent="." unique_id=606359904]
+layout_mode = 1
+anchors_preset = -1
+anchor_top = 0.007
+anchor_right = 1.0
+anchor_bottom = 0.319
+offset_top = -0.0019999146
+offset_right = -1.0
+offset_bottom = 0.01599884
+grow_horizontal = 2
+text = "XXXXXXXXXX"
+label_settings = SubResource("LabelSettings_x8lmm")
+autowrap_mode = 3
+
+[node name="Label2" type="Label" parent="." unique_id=935814402]
+layout_mode = 1
+anchors_preset = -1
+anchor_top = 0.29500002
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_top = -0.99499893
+offset_right = 1.0
+offset_bottom = -2.0
+grow_horizontal = 2
+text = "Type: XXXXXXXX
+Rarity: XXXXXXXX
+Level: X"
+label_settings = SubResource("LabelSettings_ck1dj")
+autowrap_mode = 3

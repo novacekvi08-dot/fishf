@@ -1,0 +1,10 @@
+[gd_scene format=3 uid="uid://c8o4jr7vswkxh"]
+
+[ext_resource type="Script" uid="uid://bleadifgchnhb" path="res://fish.gd" id="1_hgn23"]
+[ext_resource type="Texture2D" uid="uid://c0ugourw2hkq" path="res://fishes/PlaceholderFish.png" id="1_xu20i"]
+
+[node name="Fish" type="CharacterBody2D" unique_id=1651859483]
+script = ExtResource("1_hgn23")
+
+[node name="Sprite2D" type="Sprite2D" parent="." unique_id=1009585296]
+texture = ExtResource("1_xu20i")

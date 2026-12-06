@@ -1,0 +1,140 @@
+[gd_scene format=3 uid="uid://cihyu7iu7h8ow"]
+
+[ext_resource type="Texture2D" uid="uid://bfilptb4q0drs" path="res://assets/inventory/PlaceholderInventory.png" id="1_4axmw"]
+[ext_resource type="Script" uid="uid://cp44tjidcrs0q" path="res://scripts/inventory/showinv.gd" id="1_el5y6"]
+[ext_resource type="PackedScene" uid="uid://cn2pvxboy6a5g" path="res://scenes/inventory/slot.tscn" id="2_el5y6"]
+
+[node name="Inventory" type="Control" unique_id=264113339]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+script = ExtResource("1_el5y6")
+
+[node name="TextureRect" type="TextureRect" parent="." unique_id=1064319937]
+layout_mode = 1
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -576.0
+offset_top = -316.0
+offset_right = 576.0
+offset_bottom = 332.5
+grow_horizontal = 2
+grow_vertical = 2
+texture = ExtResource("1_4axmw")
+
+[node name="GridContainer" type="GridContainer" parent="." unique_id=1395103111]
+layout_mode = 1
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -437.0
+offset_top = -182.0
+offset_right = 437.0
+offset_bottom = 226.0
+grow_horizontal = 2
+grow_vertical = 2
+columns = 8
+
+[node name="Slot" parent="GridContainer" unique_id=649160834 instance=ExtResource("2_el5y6")]
+layout_mode = 2
+
+[node name="Slot2" parent="GridContainer" unique_id=1624611277 instance=ExtResource("2_el5y6")]
+layout_mode = 2
+
+[node name="Slot3" parent="GridContainer" unique_id=2049399806 instance=ExtResource("2_el5y6")]
+layout_mode = 2
+
+[node name="Slot4" parent="GridContainer" unique_id=836507246 instance=ExtResource("2_el5y6")]
+layout_mode = 2
+
+[node name="Slot5" parent="GridContainer" unique_id=132925653 instance=ExtResource("2_el5y6")]
+layout_mode = 2
+
+[node name="Slot6" parent="GridContainer" unique_id=309487867 instance=ExtResource("2_el5y6")]
+layout_mode = 2
+
+[node name="Slot7" parent="GridContainer" unique_id=1975511520 instance=ExtResource("2_el5y6")]
+layout_mode = 2
+
+[node name="Slot8" parent="GridContainer" unique_id=1701876391 instance=ExtResource("2_el5y6")]
+layout_mode = 2
+
+[node name="Slot9" parent="GridContainer" unique_id=925121973 instance=ExtResource("2_el5y6")]
+layout_mode = 2
+
+[node name="Slot10" parent="GridContainer" unique_id=474227899 instance=ExtResource("2_el5y6")]
+layout_mode = 2
+
+[node name="Slot11" parent="GridContainer" unique_id=372465004 instance=ExtResource("2_el5y6")]
+layout_mode = 2
+
+[node name="Slot12" parent="GridContainer" unique_id=100681692 instance=ExtResource("2_el5y6")]
+layout_mode = 2
+
+[node name="Slot13" parent="GridContainer" unique_id=319622963 instance=ExtResource("2_el5y6")]
+layout_mode = 2
+
+[node name="Slot14" parent="GridContainer" unique_id=1238970038 instance=ExtResource("2_el5y6")]
+layout_mode = 2
+
+[node name="Slot15" parent="GridContainer" unique_id=956424018 instance=ExtResource("2_el5y6")]
+layout_mode = 2
+
+[node name="Slot16" parent="GridContainer" unique_id=1880109997 instance=ExtResource("2_el5y6")]
+layout_mode = 2
+
+[node name="Slot17" parent="GridContainer" unique_id=1518877544 instance=ExtResource("2_el5y6")]
+layout_mode = 2
+
+[node name="Slot18" parent="GridContainer" unique_id=956410639 instance=ExtResource("2_el5y6")]
+layout_mode = 2
+
+[node name="Slot19" parent="GridContainer" unique_id=77186387 instance=ExtResource("2_el5y6")]
+layout_mode = 2
+
+[node name="Slot20" parent="GridContainer" unique_id=355725008 instance=ExtResource("2_el5y6")]
+layout_mode = 2
+
+[node name="Slot21" parent="GridContainer" unique_id=1929025008 instance=ExtResource("2_el5y6")]
+layout_mode = 2
+
+[node name="Slot22" parent="GridContainer" unique_id=1934642394 instance=ExtResource("2_el5y6")]
+layout_mode = 2
+
+[node name="Slot23" parent="GridContainer" unique_id=1747217856 instance=ExtResource("2_el5y6")]
+layout_mode = 2
+
+[node name="Slot24" parent="GridContainer" unique_id=910659752 instance=ExtResource("2_el5y6")]
+layout_mode = 2
+
+[node name="Slot25" parent="GridContainer" unique_id=1367177908 instance=ExtResource("2_el5y6")]
+layout_mode = 2
+
+[node name="Slot26" parent="GridContainer" unique_id=1405754689 instance=ExtResource("2_el5y6")]
+layout_mode = 2
+
+[node name="Slot27" parent="GridContainer" unique_id=1728861463 instance=ExtResource("2_el5y6")]
+layout_mode = 2
+
+[node name="Slot28" parent="GridContainer" unique_id=1060624020 instance=ExtResource("2_el5y6")]
+layout_mode = 2
+
+[node name="Slot29" parent="GridContainer" unique_id=309229149 instance=ExtResource("2_el5y6")]
+layout_mode = 2
+
+[node name="Slot30" parent="GridContainer" unique_id=248550761 instance=ExtResource("2_el5y6")]
+layout_mode = 2
+
+[node name="Slot31" parent="GridContainer" unique_id=1494129294 instance=ExtResource("2_el5y6")]
+layout_mode = 2
+
+[node name="Slot32" parent="GridContainer" unique_id=1759244825 instance=ExtResource("2_el5y6")]
+layout_mode = 2

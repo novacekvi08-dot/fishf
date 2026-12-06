@@ -1,0 +1,14 @@
+[gd_scene format=3 uid="uid://bg48bnghfweho"]
+
+[ext_resource type="Script" uid="uid://drlwcx0lpl34r" path="res://scripts/item/trans.gd" id="1_ldjfv"]
+[ext_resource type="PackedScene" uid="uid://h0ttyuek2or6" path="res://scenes/item/intereact.tscn" id="2_rtm1y"]
+[ext_resource type="Texture2D" uid="uid://ck8r2wa66wdjo" path="res://assets/items/PlaceholderDock.png" id="3_rtm1y"]
+
+[node name="Trans" type="Node2D" unique_id=764515447]
+scale = Vector2(0.5, 0.5)
+script = ExtResource("1_ldjfv")
+
+[node name="Intereact" parent="." unique_id=365983137 instance=ExtResource("2_rtm1y")]
+
+[node name="deletets" type="Sprite2D" parent="." unique_id=851271597]
+texture = ExtResource("3_rtm1y")

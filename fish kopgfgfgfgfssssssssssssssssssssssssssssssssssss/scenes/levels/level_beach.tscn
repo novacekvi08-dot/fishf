@@ -1,0 +1,501 @@
+[gd_scene format=3 uid="uid://fem4pgc3xqo"]
+
+[ext_resource type="Texture2D" uid="uid://bbmnqq8umybeq" path="res://assets/bg/PlaceholderSand.png" id="1_kc7jp"]
+[ext_resource type="PackedScene" uid="uid://bt6qp5xdysnaj" path="res://scenes/item/item.tscn" id="1_rfqgb"]
+[ext_resource type="PackedScene" uid="uid://x7ixskn1mbjl" path="res://scenes/player/player.tscn" id="2_0sk6a"]
+[ext_resource type="Texture2D" uid="uid://dw7a5px3ym25i" path="res://assets/items/PlaceholderDock.png" id="3_0gcaq"]
+[ext_resource type="PackedScene" uid="uid://bg48bnghfweho" path="res://scenes/item/trans.tscn" id="3_0sk6a"]
+[ext_resource type="PackedScene" uid="uid://bshy7r4c0lwsj" path="res://scenes/npcs/npc.tscn" id="5_ufn3h"]
+[ext_resource type="PackedScene" uid="uid://d3fdb2i1pnq16" path="res://scenes/item/transTouch.tscn" id="7_wa2ab"]
+[ext_resource type="PackedScene" uid="uid://ctoe3v6yat4nw" path="res://scenes/fishing2/water2.tscn" id="9_m8gab"]
+
+[node name="LevelBeach" type="Node2D" unique_id=976368561]
+
+[node name="Background" type="Sprite2D" parent="." unique_id=758812146]
+position = Vector2(577.5, 329)
+scale = Vector2(0.5973958, 0.59629625)
+texture = ExtResource("1_kc7jp")
+
+[node name="Bordel" type="Node2D" parent="." unique_id=1031207377]
+y_sort_enabled = true
+
+[node name="Trans" parent="Bordel" unique_id=764515447 instance=ExtResource("3_0sk6a")]
+position = Vector2(992, 335)
+end = "res://scenes/levels/shop.tscn"
+
+[node name="Sprite2D" type="Sprite2D" parent="Bordel/Trans" unique_id=1804933630]
+texture = ExtResource("3_0gcaq")
+
+[node name="Npc" parent="Bordel" unique_id=1928082226 instance=ExtResource("5_ufn3h")]
+position = Vector2(711, 516)
+dialogue = Array[String](["Hello!", "Bitchass"])
+afterDialogue = Array[String](["Havent i talked to you already?", "Bitchass"])
+faces = Array[String](["res://assets/text/PlaceholderPlayerHeadHappier.png", "res://assets/text/PlaceholderNpcHeadAngry.png"])
+afterFaces = Array[String](["res://assets/text/PlaceholderNpcHeadHappier.png", "res://assets/text/PlaceholderNpcHeadAngry.png"])
+defaultSprite = "res://assets/characters/PlaceholderNPC2.png"
+
+[node name="Trans2" parent="Bordel" unique_id=1089594499 instance=ExtResource("7_wa2ab")]
+position = Vector2(1059, 97)
+end = "res://scenes/levels/shop.tscn"
+
+[node name="Trans3" parent="Bordel" unique_id=1534965065 instance=ExtResource("7_wa2ab")]
+position = Vector2(661, -61)
+end = "res://scenes/levels/level_snow.tscn"
+pos = Vector2(500, 500)
+
+[node name="Item" parent="Bordel" unique_id=1291943377 instance=ExtResource("1_rfqgb")]
+position = Vector2(90, 113)
+item = Dictionary[StringName, Variant]({
+&"amount": 1,
+&"name": "Fish",
+&"price": 10,
+&"rarity": 1,
+&"ref": "res://assets/items/PlaceholderFish.png",
+&"type": 4
+})
+
+[node name="Item7" parent="Bordel" unique_id=1687115352 instance=ExtResource("1_rfqgb")]
+position = Vector2(1474, -151)
+item = Dictionary[StringName, Variant]({
+&"amount": 1,
+&"name": "Cheap Rod",
+&"price": 0,
+&"rarity": 2,
+&"ref": "res://assets/items/PlaceholderRod2.png",
+&"type": 1
+})
+
+[node name="Item8" parent="Bordel" unique_id=1055095473 instance=ExtResource("1_rfqgb")]
+position = Vector2(1399, 160)
+item = Dictionary[StringName, Variant]({
+&"amount": 1,
+&"name": "Good Rod",
+&"price": 0,
+&"rarity": 3,
+&"ref": "res://assets/items/PlaceholderRod3.png",
+&"type": 1
+})
+
+[node name="Item9" parent="Bordel" unique_id=2067587360 instance=ExtResource("1_rfqgb")]
+position = Vector2(1819, -142)
+item = Dictionary[StringName, Variant]({
+&"amount": 1,
+&"name": "Pro Rod",
+&"price": 0,
+&"rarity": 4,
+&"ref": "res://assets/items/PlaceholderRod.png",
+&"type": 1
+})
+
+[node name="Item10" parent="Bordel" unique_id=1332939243 instance=ExtResource("1_rfqgb")]
+position = Vector2(1786, 268)
+item = Dictionary[StringName, Variant]({
+&"amount": 1,
+&"name": "Extra Rod",
+&"price": 0,
+&"rarity": 5,
+&"ref": "res://assets/items/PlaceholderRod2.png",
+&"type": 1
+})
+
+[node name="Item11" parent="Bordel" unique_id=1486841544 instance=ExtResource("1_rfqgb")]
+position = Vector2(2116, 63)
+item = Dictionary[StringName, Variant]({
+&"amount": 1,
+&"name": "Old Rod",
+&"price": 0,
+&"rarity": 6,
+&"ref": "res://assets/items/PlaceholderRod3.png",
+&"type": 1
+})
+
+[node name="Item12" parent="Bordel" unique_id=19781582 instance=ExtResource("1_rfqgb")]
+position = Vector2(1380, 533)
+item = Dictionary[StringName, Variant]({
+&"amount": 1,
+&"name": "Cheap Hook",
+&"price": 0,
+&"rarity": 2,
+&"ref": "res://assets/items/PlaceholderHook2.png",
+&"type": 2
+})
+
+[node name="Item13" parent="Bordel" unique_id=2007183659 instance=ExtResource("1_rfqgb")]
+position = Vector2(1305, 844)
+item = Dictionary[StringName, Variant]({
+&"amount": 1,
+&"name": "Good Hook",
+&"price": 0,
+&"rarity": 3,
+&"ref": "res://assets/items/PlaceholderHook3.png",
+&"type": 2
+})
+
+[node name="Item14" parent="Bordel" unique_id=1221407746 instance=ExtResource("1_rfqgb")]
+position = Vector2(1725, 542)
+item = Dictionary[StringName, Variant]({
+&"amount": 1,
+&"name": "Pro Hook",
+&"price": 0,
+&"rarity": 4,
+&"ref": "res://assets/items/PlaceholderHook.png",
+&"type": 2
+})
+
+[node name="Item15" parent="Bordel" unique_id=152389176 instance=ExtResource("1_rfqgb")]
+position = Vector2(1692, 952)
+item = Dictionary[StringName, Variant]({
+&"amount": 1,
+&"name": "Extra Hook",
+&"price": 0,
+&"rarity": 5,
+&"ref": "res://assets/items/PlaceholderHook2.png",
+&"type": 2
+})
+
+[node name="Item16" parent="Bordel" unique_id=2117792769 instance=ExtResource("1_rfqgb")]
+position = Vector2(2022, 747)
+item = Dictionary[StringName, Variant]({
+&"amount": 1,
+&"name": "Best Hook",
+&"price": 0,
+&"rarity": 6,
+&"ref": "res://assets/items/PlaceholderHook3.png",
+&"type": 2
+})
+
+[node name="Item17" parent="Bordel" unique_id=392920135 instance=ExtResource("1_rfqgb")]
+position = Vector2(68, 772)
+item = Dictionary[StringName, Variant]({
+&"amount": 1,
+&"name": "Cheap Bait",
+&"price": 0,
+&"rarity": 2,
+&"ref": "res://assets/items/PlaceholderBait2.png",
+&"type": 3
+})
+
+[node name="Item18" parent="Bordel" unique_id=712497186 instance=ExtResource("1_rfqgb")]
+position = Vector2(-7, 1083)
+item = Dictionary[StringName, Variant]({
+&"amount": 1,
+&"name": "Good Bait",
+&"price": 0,
+&"rarity": 3,
+&"ref": "res://assets/items/PlaceholderBait3.png",
+&"type": 3
+})
+
+[node name="Item19" parent="Bordel" unique_id=599984279 instance=ExtResource("1_rfqgb")]
+position = Vector2(413, 781)
+item = Dictionary[StringName, Variant]({
+&"amount": 1,
+&"name": "Pro Bait",
+&"price": 0,
+&"rarity": 4,
+&"ref": "res://assets/items/PlaceholderBait.png",
+&"type": 3
+})
+
+[node name="Item20" parent="Bordel" unique_id=292420004 instance=ExtResource("1_rfqgb")]
+position = Vector2(380, 1191)
+item = Dictionary[StringName, Variant]({
+&"amount": 1,
+&"name": "Extra Bait",
+&"price": 0,
+&"rarity": 5,
+&"ref": "res://assets/items/PlaceholderBait2.png",
+&"type": 3
+})
+
+[node name="Item21" parent="Bordel" unique_id=1088467386 instance=ExtResource("1_rfqgb")]
+position = Vector2(710, 986)
+item = Dictionary[StringName, Variant]({
+&"amount": 1,
+&"name": "Best Bait",
+&"price": 0,
+&"rarity": 6,
+&"ref": "res://assets/items/PlaceholderBait3.png",
+&"type": 3
+})
+
+[node name="Item22" parent="Bordel" unique_id=1208975047 instance=ExtResource("1_rfqgb")]
+position = Vector2(813, -14)
+item = Dictionary[StringName, Variant]({
+&"amount": 1,
+&"name": "Deal",
+&"price": 0,
+&"rarity": 1,
+&"ref": "res://assets/items/PlaceholderDock.png",
+&"type": 5
+})
+
+[node name="Item23" parent="Bordel" unique_id=39659937 instance=ExtResource("1_rfqgb")]
+position = Vector2(738, 297)
+item = Dictionary[StringName, Variant]({
+&"amount": 1,
+&"name": "Cool Deal",
+&"price": 0,
+&"rarity": 2,
+&"ref": "res://assets/items/PlaceholderDock.png",
+&"type": 5
+})
+
+[node name="Item24" parent="Bordel" unique_id=1721844198 instance=ExtResource("1_rfqgb")]
+position = Vector2(-1002, -13)
+item = Dictionary[StringName, Variant]({
+&"amount": 1,
+&"name": "Scarf",
+&"price": 0,
+&"rarity": 3,
+&"ref": "res://assets/items/PlaceholderScarf.png",
+&"type": 5
+})
+
+[node name="Item25" parent="Bordel" unique_id=1295369973 instance=ExtResource("1_rfqgb")]
+position = Vector2(-1035, 397)
+item = Dictionary[StringName, Variant]({
+&"amount": 1,
+&"name": "Cool Scarf",
+&"price": 0,
+&"rarity": 4,
+&"ref": "res://assets/items/PlaceholderScarf.png",
+&"type": 5
+})
+
+[node name="Item26" parent="Bordel" unique_id=651762425 instance=ExtResource("1_rfqgb")]
+position = Vector2(-705, 192)
+item = Dictionary[StringName, Variant]({
+&"amount": 1,
+&"name": "Water",
+&"price": 0,
+&"rarity": 5,
+&"ref": "res://assets/items/PlaceholderWater.png",
+&"type": 5
+})
+
+[node name="Item27" parent="Bordel" unique_id=1279166618 instance=ExtResource("1_rfqgb")]
+position = Vector2(-589, 561)
+item = Dictionary[StringName, Variant]({
+&"amount": 1,
+&"name": "Cool Water",
+&"price": 0,
+&"rarity": 6,
+&"ref": "res://assets/items/PlaceholderWater.png",
+&"type": 5
+})
+
+[node name="Item2" parent="Bordel" unique_id=1142999725 instance=ExtResource("1_rfqgb")]
+position = Vector2(90, 283)
+item = Dictionary[StringName, Variant]({
+&"amount": 1,
+&"name": "Cod",
+&"price": 20,
+&"rarity": 2,
+&"ref": "res://assets/items/PlaceholderFish2.png",
+&"type": 4
+})
+
+[node name="Item3" parent="Bordel" unique_id=1022268554 instance=ExtResource("1_rfqgb")]
+position = Vector2(253, 116)
+item = Dictionary[StringName, Variant]({
+&"amount": 1,
+&"name": "Salmon",
+&"price": 30,
+&"rarity": 3,
+&"ref": "res://assets/items/PlaceholderFish3.png",
+&"type": 4
+})
+
+[node name="Item4" parent="Bordel" unique_id=849662875 instance=ExtResource("1_rfqgb")]
+position = Vector2(430, 85)
+item = Dictionary[StringName, Variant]({
+&"amount": 1,
+&"name": "Fire Fish",
+&"price": 50,
+&"rarity": 5,
+&"ref": "res://assets/items/PlaceholderFish2.png",
+&"type": 4
+})
+
+[node name="Item5" parent="Bordel" unique_id=1062227753 instance=ExtResource("1_rfqgb")]
+position = Vector2(241, 290)
+item = Dictionary[StringName, Variant]({
+&"amount": 1,
+&"name": "Carp",
+&"price": 40,
+&"rarity": 4,
+&"ref": "res://assets/items/PlaceholderFish.png",
+&"type": 4
+})
+
+[node name="Item6" parent="Bordel" unique_id=2055352958 instance=ExtResource("1_rfqgb")]
+position = Vector2(418, 262)
+item = Dictionary[StringName, Variant]({
+&"amount": 1,
+&"name": "Shark",
+&"price": 60,
+&"rarity": 6,
+&"ref": "res://assets/items/PlaceholderFish3.png",
+&"type": 4
+})
+
+[node name="Item28" parent="Bordel" unique_id=1308182010 instance=ExtResource("1_rfqgb")]
+position = Vector2(1114, 1196)
+item = Dictionary[StringName, Variant]({
+&"amount": 1,
+&"name": "Shark",
+&"price": 60,
+&"rarity": 6,
+&"ref": "res://assets/items/PlaceholderFish3.png",
+&"type": 4
+})
+
+[node name="Item29" parent="Bordel" unique_id=2084975087 instance=ExtResource("1_rfqgb")]
+position = Vector2(1114, 1196)
+item = Dictionary[StringName, Variant]({
+&"amount": 1,
+&"name": "Shark1",
+&"price": 60,
+&"rarity": 6,
+&"ref": "res://assets/items/PlaceholderFish3.png",
+&"type": 4
+})
+
+[node name="Item30" parent="Bordel" unique_id=417033898 instance=ExtResource("1_rfqgb")]
+position = Vector2(1114, 1196)
+item = Dictionary[StringName, Variant]({
+&"amount": 1,
+&"name": "Shark2",
+&"price": 60,
+&"rarity": 6,
+&"ref": "res://assets/items/PlaceholderFish3.png",
+&"type": 4
+})
+
+[node name="Item31" parent="Bordel" unique_id=595650871 instance=ExtResource("1_rfqgb")]
+position = Vector2(1114, 1196)
+item = Dictionary[StringName, Variant]({
+&"amount": 1,
+&"name": "3",
+&"price": 60,
+&"rarity": 6,
+&"ref": "res://assets/items/PlaceholderFish3.png",
+&"type": 4
+})
+
+[node name="Item32" parent="Bordel" unique_id=1312431561 instance=ExtResource("1_rfqgb")]
+position = Vector2(1114, 1196)
+item = Dictionary[StringName, Variant]({
+&"amount": 1,
+&"name": "45",
+&"price": 60,
+&"rarity": 6,
+&"ref": "res://assets/items/PlaceholderFish3.png",
+&"type": 4
+})
+
+[node name="Item33" parent="Bordel" unique_id=1129306783 instance=ExtResource("1_rfqgb")]
+position = Vector2(1114, 1196)
+item = Dictionary[StringName, Variant]({
+&"amount": 1,
+&"name": "hj",
+&"price": 60,
+&"rarity": 6,
+&"ref": "res://assets/items/PlaceholderFish3.png",
+&"type": 4
+})
+
+[node name="Item34" parent="Bordel" unique_id=1774873914 instance=ExtResource("1_rfqgb")]
+position = Vector2(1114, 1196)
+item = Dictionary[StringName, Variant]({
+&"amount": 1,
+&"name": "53",
+&"price": 60,
+&"rarity": 6,
+&"ref": "res://assets/items/PlaceholderFish3.png",
+&"type": 4
+})
+
+[node name="Item35" parent="Bordel" unique_id=187847806 instance=ExtResource("1_rfqgb")]
+position = Vector2(1114, 1196)
+item = Dictionary[StringName, Variant]({
+&"amount": 1,
+&"name": "hgfhgf",
+&"price": 60,
+&"rarity": 6,
+&"ref": "res://assets/items/PlaceholderFish3.png",
+&"type": 4
+})
+
+[node name="Item36" parent="Bordel" unique_id=499894562 instance=ExtResource("1_rfqgb")]
+position = Vector2(1114, 1196)
+item = Dictionary[StringName, Variant]({
+&"amount": 1,
+&"name": "hgfghgf",
+&"price": 60,
+&"rarity": 6,
+&"ref": "res://assets/items/PlaceholderFish3.png",
+&"type": 4
+})
+
+[node name="Item37" parent="Bordel" unique_id=1422520425 instance=ExtResource("1_rfqgb")]
+position = Vector2(1114, 1196)
+item = Dictionary[StringName, Variant]({
+&"amount": 1,
+&"name": "f",
+&"price": 60,
+&"rarity": 6,
+&"ref": "res://assets/items/PlaceholderFish3.png",
+&"type": 4
+})
+
+[node name="Item38" parent="Bordel" unique_id=772280377 instance=ExtResource("1_rfqgb")]
+position = Vector2(1114, 1196)
+item = Dictionary[StringName, Variant]({
+&"amount": 1,
+&"name": "as",
+&"price": 60,
+&"rarity": 6,
+&"ref": "res://assets/items/PlaceholderFish3.png",
+&"type": 4
+})
+
+[node name="Item39" parent="Bordel" unique_id=1517710051 instance=ExtResource("1_rfqgb")]
+position = Vector2(1114, 1196)
+item = Dictionary[StringName, Variant]({
+&"amount": 1,
+&"name": "afaf",
+&"price": 60,
+&"rarity": 6,
+&"ref": "res://assets/items/PlaceholderFish3.png",
+&"type": 4
+})
+
+[node name="Item40" parent="Bordel" unique_id=1316253701 instance=ExtResource("1_rfqgb")]
+position = Vector2(1114, 1196)
+item = Dictionary[StringName, Variant]({
+&"amount": 1,
+&"name": "sasdfgdas",
+&"price": 60,
+&"rarity": 6,
+&"ref": "res://assets/items/PlaceholderFish3.png",
+&"type": 4
+})
+
+[node name="Item41" parent="Bordel" unique_id=871110118 instance=ExtResource("1_rfqgb")]
+position = Vector2(1114, 1196)
+item = Dictionary[StringName, Variant]({
+&"amount": 1,
+&"name": "90435",
+&"price": 60,
+&"rarity": 6,
+&"ref": "res://assets/items/PlaceholderFish3.png",
+&"type": 4
+})
+
+[node name="Water" parent="Bordel" unique_id=524794472 instance=ExtResource("9_m8gab")]
+
+[node name="Player" parent="Bordel" unique_id=1984202951 instance=ExtResource("2_0sk6a")]
+position = Vector2(975, 100)
+speed = 20000

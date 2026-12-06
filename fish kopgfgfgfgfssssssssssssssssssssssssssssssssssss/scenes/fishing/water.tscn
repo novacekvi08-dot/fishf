@@ -1,0 +1,25 @@
+[gd_scene format=3 uid="uid://dgvarpsk7hi5x"]
+
+[ext_resource type="Script" uid="uid://dri7lok8ykwbe" path="res://scripts/fishing2/water.gd" id="1_h42r3"]
+[ext_resource type="Texture2D" uid="uid://j1buclaiej6h" path="res://assets/items/PlaceholderWater.png" id="2_kv6w7"]
+[ext_resource type="PackedScene" uid="uid://h0ttyuek2or6" path="res://scenes/item/intereact.tscn" id="3_74adn"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_bncpy"]
+size = Vector2(132, 133)
+
+[node name="Water" type="Node2D" unique_id=1291943377]
+scale = Vector2(0.5, 0.5)
+script = ExtResource("1_h42r3")
+
+[node name="Sprite2D" type="Sprite2D" parent="." unique_id=691931787]
+scale = Vector2(0.8, 0.8)
+texture = ExtResource("2_kv6w7")
+
+[node name="StaticBody2D" type="StaticBody2D" parent="." unique_id=545220685]
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="StaticBody2D" unique_id=1377886043]
+position = Vector2(1, -0.5)
+shape = SubResource("RectangleShape2D_bncpy")
+debug_color = Color(0.70697355, 0.444116, 0.5486219, 0.41960785)
+
+[node name="Intereact" parent="." unique_id=365983137 instance=ExtResource("3_74adn")]

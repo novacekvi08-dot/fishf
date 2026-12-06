@@ -1,0 +1,60 @@
+[gd_scene format=3 uid="uid://fem4pgc3xqo"]
+
+[ext_resource type="Texture2D" uid="uid://bbmnqq8umybeq" path="res://assets/bg/PlaceholderSand.png" id="1_kc7jp"]
+[ext_resource type="PackedScene" uid="uid://bt6qp5xdysnaj" path="res://scenes/item/item.tscn" id="1_rfqgb"]
+[ext_resource type="PackedScene" uid="uid://x7ixskn1mbjl" path="res://scenes/player/player.tscn" id="2_0sk6a"]
+[ext_resource type="PackedScene" uid="uid://bg48bnghfweho" path="res://scenes/item/trans.tscn" id="3_0sk6a"]
+[ext_resource type="PackedScene" uid="uid://bshy7r4c0lwsj" path="res://scenes/npcs/npc.tscn" id="5_ufn3h"]
+
+[node name="LevelBeach" type="Node2D" unique_id=976368561]
+
+[node name="Background" type="Sprite2D" parent="." unique_id=758812146]
+position = Vector2(577.5, 329)
+scale = Vector2(0.5973958, 0.59629625)
+texture = ExtResource("1_kc7jp")
+
+[node name="Trans" parent="." unique_id=764515447 instance=ExtResource("3_0sk6a")]
+position = Vector2(992, 335)
+end = "res://scenes/levels/shop.tscn"
+
+[node name="Item" parent="." unique_id=1291943377 instance=ExtResource("1_rfqgb")]
+position = Vector2(162, 200)
+
+[node name="Item2" parent="." unique_id=1332194929 instance=ExtResource("1_rfqgb")]
+position = Vector2(124, 401)
+item = Dictionary[StringName, Variant]({
+&"amount": 1,
+&"name": "Fishf",
+&"price": 33,
+&"rarity": 0,
+&"ref": "res://assets/items/PlaceholderFish2.png",
+&"type": 5
+})
+
+[node name="Item3" parent="." unique_id=1995478468 instance=ExtResource("1_rfqgb")]
+position = Vector2(-88, 264)
+
+[node name="Item4" parent="." unique_id=26678180 instance=ExtResource("1_rfqgb")]
+position = Vector2(-65, 426)
+
+[node name="Item5" parent="." unique_id=976957682 instance=ExtResource("1_rfqgb")]
+position = Vector2(405, 77)
+item = Dictionary[StringName, Variant]({
+&"amount": 9999,
+&"name": "Money",
+&"price": 10,
+&"rarity": 0,
+&"ref": "res://assets/items/PlaceholderFish.png",
+&"type": 4
+})
+
+[node name="Item6" parent="." unique_id=1805446618 instance=ExtResource("1_rfqgb")]
+position = Vector2(335, 223)
+
+[node name="Player" parent="." unique_id=1984202951 instance=ExtResource("2_0sk6a")]
+position = Vector2(629, 179)
+speed = 20000
+
+[node name="Npc" parent="." unique_id=1928082226 instance=ExtResource("5_ufn3h")]
+position = Vector2(711, 516)
+dialogue = Array[String](["Hello kind sir!", "My name is Mr. Moe Lester.", "You may also know me as the owner of the Moe Lest-Station!"])

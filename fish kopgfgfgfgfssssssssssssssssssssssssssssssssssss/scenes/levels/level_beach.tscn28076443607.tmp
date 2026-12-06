@@ -1,0 +1,46 @@
+[gd_scene format=3 uid="uid://fem4pgc3xqo"]
+
+[ext_resource type="PackedScene" uid="uid://bt6qp5xdysnaj" path="res://scenes/item/item.tscn" id="1_rfqgb"]
+[ext_resource type="PackedScene" uid="uid://x7ixskn1mbjl" path="res://scenes/player/player.tscn" id="2_0sk6a"]
+[ext_resource type="PackedScene" uid="uid://bg48bnghfweho" path="res://scenes/item/trans.tscn" id="3_0sk6a"]
+
+[sub_resource type="CompressedTexture2D" id="CompressedTexture2D_kc7jp"]
+load_path = "res://.godot/imported/PlaceholderSand.png-e0eb4b10fda622194e6043e70ee3bfa8.ctex"
+
+[node name="LevelBeach" type="Node2D" unique_id=976368561]
+
+[node name="Background" type="Sprite2D" parent="." unique_id=758812146]
+position = Vector2(577.5, 329)
+scale = Vector2(0.5973958, 0.59629625)
+texture = SubResource("CompressedTexture2D_kc7jp")
+
+[node name="Bordel" type="Node2D" parent="." unique_id=1627705426]
+
+[node name="Trans" parent="." unique_id=764515447 instance=ExtResource("3_0sk6a")]
+position = Vector2(417, 374)
+end = "res://scenes/levels/shop.tscn"
+
+[node name="Item" parent="." unique_id=1291943377 instance=ExtResource("1_rfqgb")]
+position = Vector2(180, 132)
+item = Dictionary[StringName, Variant]({
+&"name": "Scarf",
+&"ref": "res://assets/items/PlaceholderScarf.png"
+})
+
+[node name="Item2" parent="." unique_id=596020635 instance=ExtResource("1_rfqgb")]
+position = Vector2(940, 340)
+item = Dictionary[StringName, Variant]({
+&"name": "Scarf",
+&"ref": "res://assets/items/PlaceholderRod.png"
+})
+
+[node name="Item3" parent="." unique_id=1012063654 instance=ExtResource("1_rfqgb")]
+position = Vector2(597, 683)
+item = Dictionary[StringName, Variant]({
+&"name": "Scarf",
+&"ref": "res://assets/items/PlaceholderHook.png"
+})
+
+[node name="Player" parent="." unique_id=1984202951 instance=ExtResource("2_0sk6a")]
+position = Vector2(629, 179)
+speed = 20000

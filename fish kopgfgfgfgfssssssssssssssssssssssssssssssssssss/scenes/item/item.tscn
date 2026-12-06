@@ -1,0 +1,25 @@
+[gd_scene format=3 uid="uid://bt6qp5xdysnaj"]
+
+[ext_resource type="Script" uid="uid://dj4aav2c7c3bq" path="res://scripts/item/item.gd" id="1_vijbe"]
+[ext_resource type="PackedScene" uid="uid://h0ttyuek2or6" path="res://scenes/item/intereact.tscn" id="2_vijbe"]
+[ext_resource type="Texture2D" uid="uid://cy2super2uprt" path="res://assets/items/PlaceholderFish.png" id="2_vu0ti"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_bncpy"]
+size = Vector2(132, 133)
+
+[node name="Item" type="Node2D" unique_id=1291943377]
+scale = Vector2(0.5, 0.5)
+script = ExtResource("1_vijbe")
+
+[node name="Sprite2D" type="Sprite2D" parent="." unique_id=691931787]
+scale = Vector2(0.4, 0.4)
+texture = ExtResource("2_vu0ti")
+
+[node name="StaticBody2D" type="StaticBody2D" parent="." unique_id=545220685]
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="StaticBody2D" unique_id=1377886043]
+position = Vector2(1, -0.5)
+shape = SubResource("RectangleShape2D_bncpy")
+debug_color = Color(0.70697355, 0.444116, 0.5486219, 0.41960785)
+
+[node name="Intereact" parent="." unique_id=365983137 instance=ExtResource("2_vijbe")]

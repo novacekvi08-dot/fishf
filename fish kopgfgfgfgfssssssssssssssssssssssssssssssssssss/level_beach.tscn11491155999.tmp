@@ -1,0 +1,44 @@
+[gd_scene format=3 uid="uid://fem4pgc3xqo"]
+
+[ext_resource type="Texture2D" uid="uid://bkq0j60xwi3dg" path="res://bg/PlaceholderSand.png" id="1_dpprr"]
+[ext_resource type="PackedScene" uid="uid://x7ixskn1mbjl" path="res://player.tscn" id="2_7r55f"]
+[ext_resource type="PackedScene" uid="uid://bt6qp5xdysnaj" path="res://item.tscn" id="3_ilbif"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_e586m"]
+size = Vector2(1436, 144)
+
+[node name="LevelBeach" type="Node2D" unique_id=976368561]
+
+[node name="Background" type="Sprite2D" parent="." unique_id=758812146]
+position = Vector2(569.99994, 321.99997)
+texture = ExtResource("1_dpprr")
+
+[node name="Player" parent="." unique_id=1984202951 instance=ExtResource("2_7r55f")]
+position = Vector2(629, 179)
+speed = 75000
+
+[node name="Dock" parent="Player" unique_id=1291943377 instance=ExtResource("3_ilbif")]
+position = Vector2(-384, 244)
+scale = Vector2(0.5, 0.5)
+
+[node name="Bordel" type="Node2D" parent="." unique_id=1627705426]
+
+[node name="StaticBody2D" type="StaticBody2D" parent="Bordel" unique_id=1336503752]
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Bordel/StaticBody2D" unique_id=1531720995]
+position = Vector2(537, -75)
+shape = SubResource("RectangleShape2D_e586m")
+
+[node name="CollisionShape2D2" type="CollisionShape2D" parent="Bordel/StaticBody2D" unique_id=1191036259]
+position = Vector2(494, 727)
+shape = SubResource("RectangleShape2D_e586m")
+
+[node name="CollisionShape2D3" type="CollisionShape2D" parent="Bordel/StaticBody2D" unique_id=506169883]
+position = Vector2(1229, 286)
+rotation = 1.5707964
+shape = SubResource("RectangleShape2D_e586m")
+
+[node name="CollisionShape2D4" type="CollisionShape2D" parent="Bordel/StaticBody2D" unique_id=604448424]
+position = Vector2(-76, 324)
+rotation = 1.5707964
+shape = SubResource("RectangleShape2D_e586m")

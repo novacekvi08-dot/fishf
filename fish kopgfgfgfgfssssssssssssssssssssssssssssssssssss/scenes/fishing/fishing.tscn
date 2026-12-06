@@ -1,0 +1,61 @@
+[gd_scene format=3 uid="uid://ckwrbeoa38p51"]
+
+[ext_resource type="Script" uid="uid://cajariqd5ik3s" path="res://scripts/fishing/fishing.gd" id="1_1mg86"]
+[ext_resource type="Texture2D" uid="uid://wgld66gnl622" path="res://assets/fishing/PlaceholderFishEscape.png" id="1_nodve"]
+[ext_resource type="Script" uid="uid://b22nn266qote0" path="res://scripts/fishing/fish.gd" id="2_1mg86"]
+[ext_resource type="Script" uid="uid://ur8e7513owl2" path="res://scripts/fishing/fishing_line.gd" id="2_er1b6"]
+[ext_resource type="Texture2D" uid="uid://d1228eq7onrvd" path="res://assets/fishing/PlaceholderFish.png" id="2_lnkfm"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_bncpy"]
+
+[sub_resource type="CircleShape2D" id="CircleShape2D_bncpy"]
+
+[sub_resource type="CircleShape2D" id="CircleShape2D_e586m"]
+
+[node name="Fishing" type="Node2D" unique_id=1718529429]
+script = ExtResource("1_1mg86")
+
+[node name="FishingLine" type="Control" parent="." unique_id=668055401]
+layout_mode = 3
+anchors_preset = 0
+offset_right = 40.0
+offset_bottom = 40.0
+size_flags_horizontal = 4
+script = ExtResource("2_er1b6")
+
+[node name="CatchArea" type="Area2D" parent="." unique_id=907082967]
+scale = Vector2(8, 8)
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="CatchArea" unique_id=1933149034]
+scale = Vector2(1.25, 1.25)
+shape = SubResource("RectangleShape2D_bncpy")
+
+[node name="Border" type="Sprite2D" parent="CatchArea" unique_id=1410288104]
+scale = Vector2(0.1, 0.1)
+texture = ExtResource("1_nodve")
+
+[node name="Fish" type="RigidBody2D" parent="." unique_id=1071249589]
+gravity_scale = 0.0
+script = ExtResource("2_1mg86")
+
+[node name="Sprite2D" type="Sprite2D" parent="Fish" unique_id=1459862239]
+scale = Vector2(0.1, 0.1)
+texture = ExtResource("2_lnkfm")
+
+[node name="FishArea" type="Area2D" parent="Fish" unique_id=429487276]
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Fish/FishArea" unique_id=1064690783]
+scale = Vector2(0.8, 0.8)
+shape = SubResource("CircleShape2D_bncpy")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Fish" unique_id=1097042906]
+shape = SubResource("CircleShape2D_e586m")
+disabled = true
+
+[node name="Timer" type="Timer" parent="Fish" unique_id=423239529]
+one_shot = true
+
+[node name="Timer" type="Timer" parent="." unique_id=1332504344]
+wait_time = 0.5
+
+[connection signal="area_exited" from="CatchArea" to="Fish" method="_on_catch_area_area_exited"]

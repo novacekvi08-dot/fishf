@@ -1,0 +1,18 @@
+[gd_scene format=3 uid="uid://cn2pvxboy6a5g"]
+
+[ext_resource type="Texture2D" uid="uid://cis7xfkinukui" path="res://assets/inventory/PlaceholderSlot.png" id="1_a2xxs"]
+[ext_resource type="Script" uid="uid://cin46plrb0wyc" path="res://scenes/inventory/slot.gd" id="2_0xnbr"]
+[ext_resource type="Texture2D" uid="uid://cy2super2uprt" path="res://assets/items/PlaceholderFish.png" id="2_x1gds"]
+
+[node name="Slot" type="TextureRect" unique_id=649160834]
+offset_right = 102.0
+offset_bottom = 99.0
+texture = ExtResource("1_a2xxs")
+script = ExtResource("2_0xnbr")
+
+[node name="ItemVis" type="TextureRect" parent="." unique_id=515926947]
+layout_mode = 0
+offset_right = 102.0
+offset_bottom = 99.0
+texture = ExtResource("2_x1gds")
+expand_mode = 1

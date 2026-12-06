@@ -1,0 +1,32 @@
+[gd_scene format=3 uid="uid://bt6qp5xdysnaj"]
+
+[ext_resource type="Texture2D" uid="uid://ck8r2wa66wdjo" path="res://items/PlaceholderDock.png" id="1_tnite"]
+[ext_resource type="Script" uid="uid://by2b1kqotwccn" path="res://area_2d.gd" id="1_ttk8k"]
+
+[sub_resource type="CircleShape2D" id="CircleShape2D_bncpy"]
+radius = 137.56816
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_bncpy"]
+size = Vector2(132, 133)
+
+[node name="Dock" type="Node2D" unique_id=1291943377]
+
+[node name="Area2D" type="Area2D" parent="." unique_id=1610643145]
+script = ExtResource("1_ttk8k")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Area2D" unique_id=186188842]
+scale = Vector2(1.5, -1.5)
+shape = SubResource("CircleShape2D_bncpy")
+
+[node name="Sprite2D" type="Sprite2D" parent="." unique_id=691931787]
+texture = ExtResource("1_tnite")
+
+[node name="StaticBody2D" type="StaticBody2D" parent="." unique_id=545220685]
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="StaticBody2D" unique_id=1377886043]
+position = Vector2(1, -0.5)
+shape = SubResource("RectangleShape2D_bncpy")
+debug_color = Color(0.70697355, 0.444116, 0.5486219, 0.41960785)
+
+[connection signal="area_entered" from="Area2D" to="Area2D" method="_on_area_entered"]
+[connection signal="area_exited" from="Area2D" to="Area2D" method="_on_area_exited"]
